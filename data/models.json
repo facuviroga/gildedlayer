@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T15:32:11.559Z",
-  "new_count": 2,
-  "count": 2500,
+  "generated_at": "2026-11-29T15:34:14.357Z",
+  "new_count": 1,
+  "count": 2501,
   "excluded_count": 43,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -17425,6 +17425,20 @@
       ],
       "featured": false,
       "first_seen": "2026-11-01T13:25:49.836Z"
+    },
+    {
+      "id": "tooniverse83--court-queen-stl",
+      "slug": "court-queen-stl",
+      "title": "COURT QUEEN STL",
+      "creator": "Tooniverse83",
+      "image": "https://public-files.gumroad.com/43gc2ulxlmoe55psfbyyp2tccfxt",
+      "source_url": "https://tooniverse83.gumroad.com/l/COURTQUEEN",
+      "description": "",
+      "tags": [
+        "cartoons"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-29T15:34:14.357Z"
     },
     {
       "id": "b3dserk--b3dserk-june-term-2024-violator-sculpture-ready-for-printing",
