@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T15:34:14.357Z",
-  "new_count": 1,
-  "count": 2501,
+  "generated_at": "2026-11-30T19:14:57.961Z",
+  "new_count": 23,
+  "count": 2524,
   "excluded_count": 43,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -15509,6 +15509,34 @@
       "first_seen": "2026-11-26T16:54:53.560Z"
     },
     {
+      "id": "3d-wicked--wicked-october-2026-term-robbie-reyes-sculpture-tested-and-ready-for-3d-printing",
+      "slug": "wicked-october-2026-term-robbie-reyes-sculpture-tested-and-ready-for-3d-printing",
+      "title": "Wicked October 2026 Term Robbie Reyes Sculpture: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/ff7vb14765eb76d1sc7hejesobgi",
+      "source_url": "https://3dwicked.gumroad.com/l/RobbieReyesS",
+      "description": "",
+      "tags": [
+        "sculptures"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "3d-wicked--wicked-october-2026-term-robbie-reyes-portrait-bust-tested-and-ready-for-3d-prin",
+      "slug": "wicked-october-2026-term-robbie-reyes-portrait-bust-tested-and-ready-for-3d-prin",
+      "title": "Wicked October 2026 Term Robbie Reyes Portrait Bust: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/u5xqaqeuxuabvqr3pcc6b0srqw9q",
+      "source_url": "https://3dwicked.gumroad.com/l/RobbieReyesPB",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
       "id": "3d-wicked--wicked-movies-the-thing-1982-diorama-tested-and-ready-for-3d-printing",
       "slug": "wicked-movies-the-thing-1982-diorama-tested-and-ready-for-3d-printing",
       "title": "Wicked Movies The Thing 1982 Diorama: Tested and ready for 3D printing ",
@@ -15577,6 +15605,48 @@
       ],
       "featured": false,
       "first_seen": "2026-11-27T16:40:38.394Z"
+    },
+    {
+      "id": "3d-wicked--wicked-video-games-isaack-clarke-sculpture-tested-and-ready-for-3d-printing",
+      "slug": "wicked-video-games-isaack-clarke-sculpture-tested-and-ready-for-3d-printing",
+      "title": "Wicked Video Games Isaack Clarke Sculpture: Tested and ready for 3D printing ",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/rjj8yq0e12o1vkyx00alxelo7lbo",
+      "source_url": "https://3dwicked.gumroad.com/l/IsaackClarkeS",
+      "description": "",
+      "tags": [
+        "sculptures"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "3d-wicked--wicked-video-games-slasher-sculpture-tested-and-ready-for-3d-printing",
+      "slug": "wicked-video-games-slasher-sculpture-tested-and-ready-for-3d-printing",
+      "title": "Wicked Video Games Slasher Sculpture: Tested and ready for 3D printing ",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/uyd4cacl3yhx7ialvhuqof0a6umb",
+      "source_url": "https://3dwicked.gumroad.com/l/SlasherS",
+      "description": "",
+      "tags": [
+        "sculptures"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "3d-wicked--wicked-video-games-slasher-bust-tested-and-ready-for-3d-printing",
+      "slug": "wicked-video-games-slasher-bust-tested-and-ready-for-3d-printing",
+      "title": "Wicked Video Games Slasher Bust: Tested and ready for 3D printing ",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/qf6l7y3acz9iaxz9z1gryrdbpkax",
+      "source_url": "https://3dwicked.gumroad.com/l/SlasherB",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
     },
     {
       "id": "rechtag-studio--batman-who-laughs",
@@ -17441,6 +17511,34 @@
       "first_seen": "2026-11-29T15:34:14.357Z"
     },
     {
+      "id": "tooniverse83--prince-john-and-sir-hiss-stl",
+      "slug": "prince-john-and-sir-hiss-stl",
+      "title": "PRINCE JOHN AND SIR HISS STL",
+      "creator": "Tooniverse83",
+      "image": "https://public-files.gumroad.com/00250xrqrl1ff18na945svwems84",
+      "source_url": "https://tooniverse83.gumroad.com/l/PRINCEJOHN",
+      "description": "",
+      "tags": [
+        "cartoons"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "tooniverse83--power-line-stl",
+      "slug": "power-line-stl",
+      "title": "POWER LINE STL",
+      "creator": "Tooniverse83",
+      "image": "https://public-files.gumroad.com/j87brzurmily18ct5vcaddd6e8ml",
+      "source_url": "https://tooniverse83.gumroad.com/l/POPSUPERSTAR",
+      "description": "",
+      "tags": [
+        "cartoons"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
       "id": "b3dserk--b3dserk-june-term-2024-violator-sculpture-ready-for-printing",
       "slug": "b3dserk-june-term-2024-violator-sculpture-ready-for-printing",
       "title": "B3DSERK June term 2024 Violator Sculpture ready for printing",
@@ -18678,6 +18776,34 @@
       ],
       "featured": false,
       "first_seen": "2026-10-25T11:30:48.128Z"
+    },
+    {
+      "id": "b3dserk--b3dserk-november-term-2026-tin-tin-and-milou-diorama-ready-for-printing",
+      "slug": "b3dserk-november-term-2026-tin-tin-and-milou-diorama-ready-for-printing",
+      "title": "B3DSERK November Term 2026 Tin Tin and Milou Diorama ready for printing",
+      "creator": "B3DSerk",
+      "image": "https://public-files.gumroad.com/6pvj09f38mk80t3avrap5yjh7509",
+      "source_url": "https://b3dserk.gumroad.com/l/TinTinyMilouD",
+      "description": "",
+      "tags": [
+        "dioramas"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "b3dserk--b3dserk-november-term-2026-milou-portrait-bust-ready-for-printing",
+      "slug": "b3dserk-november-term-2026-milou-portrait-bust-ready-for-printing",
+      "title": "B3DSERK November Term 2026 Milou Portrait Bust ready for printing",
+      "creator": "B3DSerk",
+      "image": "https://public-files.gumroad.com/u4q6t18wx5ji6qg21j4ge5y688be",
+      "source_url": "https://b3dserk.gumroad.com/l/MilouPB",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
     },
     {
       "id": "kaidan-3d--urahara-kisuke-bankai-bleach-stl-ready-for-3d-printing",
@@ -22652,6 +22778,60 @@
       ],
       "featured": false,
       "first_seen": "2020-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "vs3d--mikey-90-s-toon-tmnt",
+      "slug": "mikey-90-s-toon-tmnt",
+      "title": "Mikey 90's toon TMNT",
+      "creator": "VS3D",
+      "image": "https://public-files.gumroad.com/wsplvgb2qz5nbvzf4hqc7dqbur2f",
+      "source_url": "https://vs3d.gumroad.com/l/qwyfl",
+      "description": "",
+      "tags": [
+        "movies",
+        "cartoons",
+        "tmnt"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "vs3d--edward-scissorhands",
+      "slug": "edward-scissorhands",
+      "title": "Edward Scissorhands",
+      "creator": "VS3D",
+      "image": "https://public-files.gumroad.com/ewfo2ws7cfpcutbm1jyssbws4xev",
+      "source_url": "https://vs3d.gumroad.com/l/hdfgiz",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "vs3d--gollum-lotr",
+      "slug": "gollum-lotr",
+      "title": "Gollum LOTR",
+      "creator": "VS3D",
+      "image": "https://public-files.gumroad.com/whrwvsilghmtr7jrpmu3f88es77j",
+      "source_url": "https://vs3d.gumroad.com/l/frdhsm",
+      "description": "",
+      "tags": [
+        "lotr"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "vs3d--the-nun",
+      "slug": "the-nun",
+      "title": "The NUN",
+      "creator": "VS3D",
+      "image": "https://public-files.gumroad.com/126smo3luy4rfv4epvcwdchk7jun",
+      "source_url": "https://vs3d.gumroad.com/l/vfmsc",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
     },
     {
       "id": "vs3d--red-sonja-3d-poster",
@@ -37168,6 +37348,134 @@
       ],
       "featured": false,
       "first_seen": "2026-11-21T14:40:01.621Z"
+    },
+    {
+      "id": "carlos-edu--knight-and-his-protege-3d-print",
+      "slug": "knight-and-his-protege-3d-print",
+      "title": "Knight and his protege 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/3eka6qbawrd0bvjawm7bz22fsnk8",
+      "source_url": "https://carlosedu.gumroad.com/l/mjjbkr",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "carlos-edu--cereza-bayonetta-3d-print",
+      "slug": "cereza-bayonetta-3d-print",
+      "title": "Cereza Bayonetta 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/2rgmu7gt1lwoatnldvrlzee1yqaz",
+      "source_url": "https://carlosedu.gumroad.com/l/fbgkcy",
+      "description": "",
+      "tags": [
+        "videogames",
+        "bayonetta"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "carlos-edu--famine-3d-print",
+      "slug": "famine-3d-print",
+      "title": "Famine 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/oqrn8aed00x1mleleos6bl84quwh",
+      "source_url": "https://carlosedu.gumroad.com/l/xghvlg",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "carlos-edu--jean-piere-polnareff-and-silver-chariot-3d-print",
+      "slug": "jean-piere-polnareff-and-silver-chariot-3d-print",
+      "title": "Jean Piere Polnareff and Silver Chariot 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/7w5sx7rbsifl6xo6jukuxdmt7fwo",
+      "source_url": "https://carlosedu.gumroad.com/l/bkzdrd",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "carlos-edu--link-3d-print",
+      "slug": "link-3d-print",
+      "title": "Link 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/eqphdkroeenj2gonen2nl0jy8dpg",
+      "source_url": "https://carlosedu.gumroad.com/l/bsubme",
+      "description": "",
+      "tags": [
+        "videogames",
+        "zelda"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "carlos-edu--jungle-queen-3d-print",
+      "slug": "jungle-queen-3d-print",
+      "title": "Jungle Queen 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/syw008t4scxpai4k594yfevmmss5",
+      "source_url": "https://carlosedu.gumroad.com/l/roihj",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "carlos-edu--diorama-rebecca-and-lucy-3d-print",
+      "slug": "diorama-rebecca-and-lucy-3d-print",
+      "title": "Diorama Rebecca and Lucy 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/akbyzgkakeuzuuqtz0jhbpyrm0mm",
+      "source_url": "https://carlosedu.gumroad.com/l/blxgtr",
+      "description": "",
+      "tags": [
+        "dioramas"
+      ],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "carlos-edu--sci-fi-android-3d-print",
+      "slug": "sci-fi-android-3d-print",
+      "title": "Sci Fi Android 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/reyke2hdben8mw8901reb5spccp0",
+      "source_url": "https://carlosedu.gumroad.com/l/mveihd",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "carlos-edu--ryuko-matoi-3d-print",
+      "slug": "ryuko-matoi-3d-print",
+      "title": "Ryuko Matoi 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/f03zq5n2keg9xvd6ujv1ugv0z5y2",
+      "source_url": "https://carlosedu.gumroad.com/l/gdjbzt",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "carlos-edu--shion-3d-print",
+      "slug": "shion-3d-print",
+      "title": "Shion 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/in4ymo0mg9uyusfhjsm6vysymsm8",
+      "source_url": "https://carlosedu.gumroad.com/l/kdnwd",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-11-30T19:14:57.961Z"
     }
   ]
 }
