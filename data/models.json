@@ -1,13 +1,25 @@
 {
-  "generated_at": "2026-11-30T19:14:57.961Z",
-  "new_count": 23,
-  "count": 2524,
+  "generated_at": "2026-12-02T02:31:57.647Z",
+  "new_count": 15,
+  "count": 2539,
   "excluded_count": 43,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
     "[Tanuki Figures] missing #app[data-page] (Gumroad page shape changed?)"
   ],
   "models": [
+    {
+      "id": "zenith-collectibles--joel-miller-3d-print",
+      "slug": "joel-miller-3d-print",
+      "title": "JOEL  MILLER 3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/am1c19n1ibi582xu6yavpdheqhd6",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/tnlwx",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
+    },
     {
       "id": "zenith-collectibles--l-3d-print",
       "slug": "l-3d-print",
@@ -19,6 +31,23 @@
       "tags": [],
       "featured": false,
       "first_seen": "2026-11-28T15:32:11.559Z"
+    },
+    {
+      "id": "zenith-collectibles--moana-3d-print",
+      "slug": "moana-3d-print",
+      "title": "MOANA 3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/vxj5r0aedr115vowetkhse8yht0d",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/xmwiyr",
+      "description": "",
+      "tags": [
+        "disney-princess",
+        "movies",
+        "cartoons",
+        "pixar-disney"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
     },
     {
       "id": "zenith-collectibles--hulk-3d-print",
@@ -87,6 +116,21 @@
       ],
       "featured": false,
       "first_seen": "2026-11-02T15:54:35.044Z"
+    },
+    {
+      "id": "zenith-collectibles--asta-3d-print",
+      "slug": "asta-3d-print",
+      "title": "ASTA 3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/36c15ldtl63lmjz9xytwtf8ii2xp",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/gicsvn",
+      "description": "",
+      "tags": [
+        "anime",
+        "black-clover"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
     },
     {
       "id": "zenith-collectibles--freddy-fazbear-3d-print",
@@ -15607,6 +15651,22 @@
       "first_seen": "2026-11-27T16:40:38.394Z"
     },
     {
+      "id": "3d-wicked--wicked-video-games-dead-space-diorama-tested-and-ready-for-3d-printing",
+      "slug": "wicked-video-games-dead-space-diorama-tested-and-ready-for-3d-printing",
+      "title": "Wicked Video Games Dead Space Diorama: Tested and ready for 3D printing ",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/daawltsa6ytyz8oqt0qwa5y31bow",
+      "source_url": "https://3dwicked.gumroad.com/l/DeadSpaceD",
+      "description": "",
+      "tags": [
+        "dead-space",
+        "dioramas",
+        "videogames"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
+    },
+    {
       "id": "3d-wicked--wicked-video-games-isaack-clarke-sculpture-tested-and-ready-for-3d-printing",
       "slug": "wicked-video-games-isaack-clarke-sculpture-tested-and-ready-for-3d-printing",
       "title": "Wicked Video Games Isaack Clarke Sculpture: Tested and ready for 3D printing ",
@@ -15633,6 +15693,20 @@
       ],
       "featured": false,
       "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "3d-wicked--wicked-video-games-isaack-clarke-bust-tested-and-ready-for-3d-printing",
+      "slug": "wicked-video-games-isaack-clarke-bust-tested-and-ready-for-3d-printing",
+      "title": "Wicked Video Games Isaack Clarke Bust: Tested and ready for 3D printing ",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/c9q3x36u1fp9wwd5fbpuu06ei172",
+      "source_url": "https://3dwicked.gumroad.com/l/IsaackClarkeB",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
     },
     {
       "id": "3d-wicked--wicked-video-games-slasher-bust-tested-and-ready-for-3d-printing",
@@ -16427,6 +16501,140 @@
       ],
       "featured": false,
       "first_seen": "2026-11-01T13:25:49.836Z"
+    },
+    {
+      "id": "rechtag-studio--urahara-november-2026",
+      "slug": "urahara-november-2026",
+      "title": "Urahara - November 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/h72a5ww50jo7k41huvfbz71twusy",
+      "source_url": "https://rechtagstudio.gumroad.com/l/urahara",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
+    },
+    {
+      "id": "rechtag-studio--kid-vegeta-november-2026",
+      "slug": "kid-vegeta-november-2026",
+      "title": "Kid Vegeta - November 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/uzanxizovc2cn1ga988uesrhqu1b",
+      "source_url": "https://rechtagstudio.gumroad.com/l/kidvegeta",
+      "description": "",
+      "tags": [
+        "anime",
+        "dragon-ball"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
+    },
+    {
+      "id": "rechtag-studio--roxy-november-2026",
+      "slug": "roxy-november-2026",
+      "title": "Roxy - November 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/tql785o88r4iirat2rffk45p0h2a",
+      "source_url": "https://rechtagstudio.gumroad.com/l/roxy",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
+    },
+    {
+      "id": "rechtag-studio--mojo-jojo-november-2026",
+      "slug": "mojo-jojo-november-2026",
+      "title": "Mojo Jojo - November 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/6yhbc3hpz15tz8fw5z7huwuos9w8",
+      "source_url": "https://rechtagstudio.gumroad.com/l/mojojojo",
+      "description": "",
+      "tags": [
+        "anime",
+        "jojo"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
+    },
+    {
+      "id": "rechtag-studio--proto-man-november-2026",
+      "slug": "proto-man-november-2026",
+      "title": "Proto Man - November 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/9e2z0jaj7k63yn06v5qnzp15ph77",
+      "source_url": "https://rechtagstudio.gumroad.com/l/protoman",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
+    },
+    {
+      "id": "rechtag-studio--she-hulk-november-2026",
+      "slug": "she-hulk-november-2026",
+      "title": "She-Hulk - November 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/p9xfbvfwctpfzuy6ob6kt6eq5n0r",
+      "source_url": "https://rechtagstudio.gumroad.com/l/shehulk",
+      "description": "",
+      "tags": [
+        "marvel",
+        "avengers"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
+    },
+    {
+      "id": "rechtag-studio--x-23-november-2026",
+      "slug": "x-23-november-2026",
+      "title": "X-23 - November 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/lgftas91caz9dlo4hdk06f1zv1ot",
+      "source_url": "https://rechtagstudio.gumroad.com/l/x23",
+      "description": "",
+      "tags": [
+        "marvel"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
+    },
+    {
+      "id": "rechtag-studio--wukong-november-2026",
+      "slug": "wukong-november-2026",
+      "title": "Wukong - November 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/s4qpqcycikw4nxg9iznf50paqgge",
+      "source_url": "https://rechtagstudio.gumroad.com/l/wukong",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
+    },
+    {
+      "id": "rechtag-studio--rimuru",
+      "slug": "rimuru",
+      "title": "Rimuru",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/k6jmi4uno2c2zsewhz4934pjxz5s",
+      "source_url": "https://rechtagstudio.gumroad.com/l/rimuru",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
+    },
+    {
+      "id": "rechtag-studio--luffy-gear-5",
+      "slug": "luffy-gear-5",
+      "title": "Luffy Gear 5",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/0p9hyxafefqekj5z8gdd95xffr1z",
+      "source_url": "https://rechtagstudio.gumroad.com/l/LuffyGear5",
+      "description": "",
+      "tags": [
+        "anime",
+        "one-piece"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-02T02:31:57.647Z"
     },
     {
       "id": "tooniverse83--hank-stl",
