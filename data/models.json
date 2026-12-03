@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T02:31:57.647Z",
-  "new_count": 15,
-  "count": 2539,
-  "excluded_count": 43,
+  "generated_at": "2026-12-03T07:22:15.172Z",
+  "new_count": 1,
+  "count": 2540,
+  "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
     "[Tanuki Figures] missing #app[data-page] (Gumroad page shape changed?)"
@@ -2714,7 +2714,7 @@
       "slug": "wicked-marvel-tony-stark-sculpture-tested-and-ready-for-3d-printing",
       "title": "Wicked Marvel Tony Stark Sculpture: Tested and ready for 3d printing",
       "creator": "3D Wicked",
-      "image": "https://public-files.gumroad.com/wzvlj01bo44h7wh04dlse1i8bqmm",
+      "image": "https://public-files.gumroad.com/1cy0qorg4bon15mp3u186prhs4hz",
       "source_url": "https://3dwicked.gumroad.com/l/TonyStarkS",
       "description": "",
       "tags": [
@@ -7510,7 +7510,7 @@
       "slug": "wicked-marvel-iron-man-2024-portrait-bust-tested-and-ready-for-3d-printing",
       "title": "Wicked Marvel Iron Man 2024 Portrait Bust: Tested and ready for 3D printing",
       "creator": "3D Wicked",
-      "image": "https://public-files.gumroad.com/rc8mtxpkpf9ubfghz8o97ww1wljs",
+      "image": "https://public-files.gumroad.com/817f7rgrggd4c0r8wjxouygxeuiz",
       "source_url": "https://3dwicked.gumroad.com/l/IronMan2024P",
       "description": "",
       "tags": [
@@ -16635,6 +16635,21 @@
       ],
       "featured": false,
       "first_seen": "2026-12-02T02:31:57.647Z"
+    },
+    {
+      "id": "rechtag-studio--link-epona-november-2026",
+      "slug": "link-epona-november-2026",
+      "title": "Link & Epona - November 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/9oj4nwujsl3lppr6291ri4qbnrd3",
+      "source_url": "https://rechtagstudio.gumroad.com/l/linkepona",
+      "description": "",
+      "tags": [
+        "videogames",
+        "zelda"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-03T07:22:15.172Z"
     },
     {
       "id": "tooniverse83--hank-stl",
