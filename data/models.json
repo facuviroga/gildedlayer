@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T07:22:15.172Z",
-  "new_count": 1,
-  "count": 2540,
+  "generated_at": "2026-12-04T14:52:06.263Z",
+  "new_count": 3,
+  "count": 2543,
   "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -7478,7 +7478,7 @@
       "slug": "wicked-marvel-iron-man-and-iron-monger-diorama-sculpture-tested-and-ready-for-3d",
       "title": "Wicked Marvel Iron Man and Iron Monger Diorama Sculpture: Tested and ready for 3D printing",
       "creator": "3D Wicked",
-      "image": "https://public-files.gumroad.com/25mc2zkn22r59joxpcwhhgxshx38",
+      "image": "https://public-files.gumroad.com/ub0pex9qnzfougu8cmi3giw6uxfl",
       "source_url": "https://3dwicked.gumroad.com/l/IronManandIronMonger",
       "description": "",
       "tags": [
@@ -11541,7 +11541,7 @@
       "slug": "wicked-marvel-august-2025-term-iron-man-2025-sculpture-tested-and-ready-for-3d-p",
       "title": "Wicked Marvel August 2025 Term Iron Man 2025 Sculpture: Tested and ready for 3D printing",
       "creator": "3D Wicked",
-      "image": "https://public-files.gumroad.com/t4383myjc5bgokcgmrl0j3kaa94y",
+      "image": "https://public-files.gumroad.com/2psf4iy3zk71dm2mvms8vx6pmhsg",
       "source_url": "https://3dwicked.gumroad.com/l/IronMan2025",
       "description": "",
       "tags": [
@@ -11603,7 +11603,7 @@
       "slug": "wicked-marvel-august-2025-term-iron-man-2025-portrait-bust-tested-and-ready-for",
       "title": "Wicked Marvel August 2025 Term Iron Man 2025 Portrait Bust: Tested and ready for 3D printing",
       "creator": "3D Wicked",
-      "image": "https://public-files.gumroad.com/27ic49zbbb5jgbz0k3kuz8kohbau",
+      "image": "https://public-files.gumroad.com/8fbfsgr8yl2vopx6h1huwts1sx2q",
       "source_url": "https://3dwicked.gumroad.com/l/IronMan2025PB",
       "description": "",
       "tags": [
@@ -19027,6 +19027,48 @@
       ],
       "featured": false,
       "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "kaidan-3d--tk-x-patamon-digimon-stl-ready-for-3d-printing",
+      "slug": "tk-x-patamon-digimon-stl-ready-for-3d-printing",
+      "title": "TK x Patamon DIGIMON - STL Ready for 3D Printing",
+      "creator": "Kaidan 3D",
+      "image": "https://public-files.gumroad.com/ykrvlikds3gu3b2ylrueq5n5gutt",
+      "source_url": "https://kaidan3d.gumroad.com/l/axqcnl",
+      "description": "",
+      "tags": [
+        "digimon"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-04T14:52:06.263Z"
+    },
+    {
+      "id": "kaidan-3d--mimi-x-palmon-digimon-stl-ready-for-3d-printing",
+      "slug": "mimi-x-palmon-digimon-stl-ready-for-3d-printing",
+      "title": "Mimi x Palmon DIGIMON - STL Ready for 3D Printing",
+      "creator": "Kaidan 3D",
+      "image": "https://public-files.gumroad.com/kh8o045kwc1gu6ir15y50s0ct7ci",
+      "source_url": "https://kaidan3d.gumroad.com/l/islqcr",
+      "description": "",
+      "tags": [
+        "digimon"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-04T14:52:06.263Z"
+    },
+    {
+      "id": "kaidan-3d--mimi-and-palmon-x-tk-and-patamon-digimon-stl-ready-for-3d-printing",
+      "slug": "mimi-and-palmon-x-tk-and-patamon-digimon-stl-ready-for-3d-printing",
+      "title": "Mimi and Palmon x TK and Patamon DIGIMON - STL Ready for 3D Printing",
+      "creator": "Kaidan 3D",
+      "image": "https://public-files.gumroad.com/2ezgbowyfs1m96kbcdpma6puq1u0",
+      "source_url": "https://kaidan3d.gumroad.com/l/nagnhz",
+      "description": "",
+      "tags": [
+        "digimon"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-04T14:52:06.263Z"
     },
     {
       "id": "kaidan-3d--urahara-kisuke-bankai-bleach-stl-ready-for-3d-printing",
