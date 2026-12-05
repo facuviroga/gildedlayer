@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T14:52:06.263Z",
-  "new_count": 3,
-  "count": 2543,
+  "generated_at": "2026-12-05T15:38:35.161Z",
+  "new_count": 2,
+  "count": 2545,
   "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -6642,7 +6642,7 @@
       "slug": "wicked-marvel-dr-doom-sculpture-stls-ready-for-printing",
       "title": "Wicked Marvel Dr. Doom Sculpture: STLs ready for printing",
       "creator": "3D Wicked",
-      "image": "https://public-files.gumroad.com/viwhxxq5ppr0wj7zg8zal88tqnnb",
+      "image": "https://public-files.gumroad.com/siqmz0wccb8uhiwco64zj7lvis2h",
       "source_url": "https://3dwicked.gumroad.com/l/DrDoomS",
       "description": "",
       "tags": [
@@ -19015,6 +19015,20 @@
       "first_seen": "2026-11-30T19:14:57.961Z"
     },
     {
+      "id": "b3dserk--b3dserk-november-term-2026-tin-tin-portrait-bust-ready-for-printing",
+      "slug": "b3dserk-november-term-2026-tin-tin-portrait-bust-ready-for-printing",
+      "title": "B3DSERK November Term 2026 Tin Tin Portrait Bust ready for printing",
+      "creator": "B3DSerk",
+      "image": "https://public-files.gumroad.com/3sos5vgytzn7gbbg5nw1zn35o2nk",
+      "source_url": "https://b3dserk.gumroad.com/l/TinTinPB",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-05T15:38:35.161Z"
+    },
+    {
       "id": "b3dserk--b3dserk-november-term-2026-milou-portrait-bust-ready-for-printing",
       "slug": "b3dserk-november-term-2026-milou-portrait-bust-ready-for-printing",
       "title": "B3DSERK November Term 2026 Milou Portrait Bust ready for printing",
@@ -19027,6 +19041,21 @@
       ],
       "featured": false,
       "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "kaidan-3d--tank-solo-leveling-stl-ready-for-3d-printing",
+      "slug": "tank-solo-leveling-stl-ready-for-3d-printing",
+      "title": "Tank SOLO LEVELING - STL Ready for 3D Printing",
+      "creator": "Kaidan 3D",
+      "image": "https://public-files.gumroad.com/tlnb3q51y7ljluutj0ahig3yvnq2",
+      "source_url": "https://kaidan3d.gumroad.com/l/ixmhnk",
+      "description": "",
+      "tags": [
+        "anime",
+        "solo-leveling"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-05T15:38:35.161Z"
     },
     {
       "id": "kaidan-3d--tk-x-patamon-digimon-stl-ready-for-3d-printing",
