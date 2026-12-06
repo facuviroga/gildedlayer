@@ -1,13 +1,25 @@
 {
-  "generated_at": "2026-12-05T15:38:35.161Z",
+  "generated_at": "2026-12-06T15:40:24.236Z",
   "new_count": 2,
-  "count": 2545,
+  "count": 2547,
   "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
     "[Tanuki Figures] missing #app[data-page] (Gumroad page shape changed?)"
   ],
   "models": [
+    {
+      "id": "zenith-collectibles--throg-3d-print",
+      "slug": "throg-3d-print",
+      "title": "THROG 3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/afrkjvbhsv55ju6dx5hlr2qx3ts2",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/ozkqm",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-06T15:40:24.236Z"
+    },
     {
       "id": "zenith-collectibles--joel-miller-3d-print",
       "slug": "joel-miller-3d-print",
@@ -19041,6 +19053,22 @@
       ],
       "featured": false,
       "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "b3dserk--b3dserk-december-term-2026-christmas-ornaments-batman-returns-ready-for-printing",
+      "slug": "b3dserk-december-term-2026-christmas-ornaments-batman-returns-ready-for-printing",
+      "title": "B3DSERK December Term 2026 Christmas Ornaments Batman Returns ready for printing ",
+      "creator": "B3DSerk",
+      "image": "https://public-files.gumroad.com/twslwxejr6u47ufvv4oqr44wf7kn",
+      "source_url": "https://b3dserk.gumroad.com/l/zsbfus",
+      "description": "",
+      "tags": [
+        "dc",
+        "movies",
+        "batman-1989-burton"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-06T15:40:24.236Z"
     },
     {
       "id": "kaidan-3d--tank-solo-leveling-stl-ready-for-3d-printing",
