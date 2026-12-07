@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T15:40:24.236Z",
-  "new_count": 2,
-  "count": 2547,
+  "generated_at": "2026-12-07T19:35:57.513Z",
+  "new_count": 11,
+  "count": 2558,
   "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -10104,7 +10104,7 @@
       "slug": "wicked-marvel-dr-doom-horse-sculpture-tested-and-ready-for-3d-printing",
       "title": "Wicked Marvel Dr. Doom Horse Sculpture: Tested and ready for 3D printing",
       "creator": "3D Wicked",
-      "image": "https://public-files.gumroad.com/afgk2s6yvdddpdwv2y1mwm8cdeyo",
+      "image": "https://public-files.gumroad.com/349me5uvnwo2e9ssubd48vveie5v",
       "source_url": "https://3dwicked.gumroad.com/l/DrDoomHorse",
       "description": "",
       "tags": [
@@ -10119,7 +10119,7 @@
       "slug": "wicked-marvel-dr-doom-portrait-bust-tested-and-ready-for-3d-printing",
       "title": "Wicked Marvel Dr Doom Portrait Bust: Tested and ready for 3D printing",
       "creator": "3D Wicked",
-      "image": "https://public-files.gumroad.com/15yqtkmh1l3cftdwk6s0lqlilr0h",
+      "image": "https://public-files.gumroad.com/jyluih98f9f71a0en9yhbisgpa7g",
       "source_url": "https://3dwicked.gumroad.com/l/DoomPB",
       "description": "",
       "tags": [
@@ -37798,6 +37798,166 @@
       "tags": [],
       "featured": false,
       "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "carlos-edu--guts-bust-3d-print",
+      "slug": "guts-bust-3d-print",
+      "title": "Guts Bust 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/nlu6f8mrixrss4abvu7rbv1rtv71",
+      "source_url": "https://carlosedu.gumroad.com/l/qiiqqx",
+      "description": "",
+      "tags": [
+        "anime",
+        "berserk",
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-07T19:35:57.513Z"
+    },
+    {
+      "id": "carlos-edu--cereza-bayonetta-bust-3d-print",
+      "slug": "cereza-bayonetta-bust-3d-print",
+      "title": "Cereza Bayonetta Bust 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/5mmjmlfi0r8vmz1maf7z2kmolc8j",
+      "source_url": "https://carlosedu.gumroad.com/l/xfygtiy",
+      "description": "",
+      "tags": [
+        "videogames",
+        "bayonetta",
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-07T19:35:57.513Z"
+    },
+    {
+      "id": "carlos-edu--famine-bust-3d-print",
+      "slug": "famine-bust-3d-print",
+      "title": "Famine Bust 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/9au284p5u2ea4p04ijau0rrxqm09",
+      "source_url": "https://carlosedu.gumroad.com/l/pxyowf",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-07T19:35:57.513Z"
+    },
+    {
+      "id": "carlos-edu--knight-and-his-protege-bust-3d-print",
+      "slug": "knight-and-his-protege-bust-3d-print",
+      "title": "Knight and his protege Bust 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/vblzwsh73ig1ix559j3dlxwm4qkw",
+      "source_url": "https://carlosedu.gumroad.com/l/ibniz",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-07T19:35:57.513Z"
+    },
+    {
+      "id": "carlos-edu--link-bust-3d-print",
+      "slug": "link-bust-3d-print",
+      "title": "Link Bust 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/wklc9mzktrt90ouj3xx1fominxqw",
+      "source_url": "https://carlosedu.gumroad.com/l/voxnxp",
+      "description": "",
+      "tags": [
+        "videogames",
+        "zelda",
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-07T19:35:57.513Z"
+    },
+    {
+      "id": "carlos-edu--jungle-queen-bust-3d-print",
+      "slug": "jungle-queen-bust-3d-print",
+      "title": "Jungle Queen Bust 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/w9c46t8bjeib48rf8usulsytbz8s",
+      "source_url": "https://carlosedu.gumroad.com/l/nxnfcu",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-07T19:35:57.513Z"
+    },
+    {
+      "id": "carlos-edu--jean-piere-polnareff-bust-3d-print",
+      "slug": "jean-piere-polnareff-bust-3d-print",
+      "title": "Jean Piere Polnareff Bust 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/bwitxbhg5qptpnxvpygptfmwoh0c",
+      "source_url": "https://carlosedu.gumroad.com/l/jgvlkl",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-07T19:35:57.513Z"
+    },
+    {
+      "id": "carlos-edu--ryuko-matoi-bust-3d-print",
+      "slug": "ryuko-matoi-bust-3d-print",
+      "title": "Ryuko Matoi Bust 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/g3edojz3y6xsbrqic2j8s5n9zpkr",
+      "source_url": "https://carlosedu.gumroad.com/l/zuysyt",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-07T19:35:57.513Z"
+    },
+    {
+      "id": "carlos-edu--sci-fi-android-bust-3d-print",
+      "slug": "sci-fi-android-bust-3d-print",
+      "title": "Sci Fi Android Bust 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/ohlj6l363v0ix95jamlpsv2c892z",
+      "source_url": "https://carlosedu.gumroad.com/l/svlsuc",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-07T19:35:57.513Z"
+    },
+    {
+      "id": "carlos-edu--shion-bust-3d-print",
+      "slug": "shion-bust-3d-print",
+      "title": "Shion Bust 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/mzvua0w2663tx67hkjwmax1pk83g",
+      "source_url": "https://carlosedu.gumroad.com/l/ronwgm",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-07T19:35:57.513Z"
+    },
+    {
+      "id": "carlos-edu--silver-chariot-bust-3d-print",
+      "slug": "silver-chariot-bust-3d-print",
+      "title": "Silver Chariot Bust 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/sgyh992xfdn7o65hka5khx4sr008",
+      "source_url": "https://carlosedu.gumroad.com/l/thwvd",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-07T19:35:57.513Z"
     }
   ]
 }
