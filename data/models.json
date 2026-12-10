@@ -1,13 +1,25 @@
 {
-  "generated_at": "2026-12-09T20:59:57.936Z",
-  "new_count": 0,
-  "count": 2558,
+  "generated_at": "2026-12-10T22:45:09.563Z",
+  "new_count": 1,
+  "count": 2559,
   "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
     "[Tanuki Figures] missing #app[data-page] (Gumroad page shape changed?)"
   ],
   "models": [
+    {
+      "id": "zenith-collectibles--doctor-doom-3d-print",
+      "slug": "doctor-doom-3d-print",
+      "title": "DOCTOR DOOM 3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/vwzz1tpsqx4rjog0i2zzmq1i1o66",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/qnliro",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-10T22:45:09.563Z"
+    },
     {
       "id": "zenith-collectibles--throg-3d-print",
       "slug": "throg-3d-print",
