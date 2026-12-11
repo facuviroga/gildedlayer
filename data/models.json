@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T22:45:09.563Z",
+  "generated_at": "2026-12-11T23:31:08.252Z",
   "new_count": 1,
-  "count": 2559,
+  "count": 2560,
   "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -4916,7 +4916,7 @@
       "slug": "wicked-marvel-dr-doom-f4-diorama-version-sculpture-tested-and-ready-for-3d-print",
       "title": "Wicked Marvel Dr Doom (F4 Diorama Version) Sculpture: Tested and ready for 3d printing",
       "creator": "3D Wicked",
-      "image": "https://public-files.gumroad.com/3yr16sbect00d5j9bc9b431tgszf",
+      "image": "https://public-files.gumroad.com/kb173xi1cuvd5lcn9wf01807g6do",
       "source_url": "https://3dwicked.gumroad.com/l/DrDoom4fS",
       "description": "",
       "tags": [
@@ -19081,6 +19081,21 @@
       ],
       "featured": false,
       "first_seen": "2026-12-06T15:40:24.236Z"
+    },
+    {
+      "id": "kaidan-3d--mitsuri-kanroji-demon-slayer-stl-ready-for-3d-printing",
+      "slug": "mitsuri-kanroji-demon-slayer-stl-ready-for-3d-printing",
+      "title": "Mitsuri Kanroji DEMON SLAYER - STL Ready for 3D Printing",
+      "creator": "Kaidan 3D",
+      "image": "https://public-files.gumroad.com/p568j1vnzsotfzys4npd21t9i3pc",
+      "source_url": "https://kaidan3d.gumroad.com/l/ynlrnj",
+      "description": "",
+      "tags": [
+        "anime",
+        "demon-slayer"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-11T23:31:08.252Z"
     },
     {
       "id": "kaidan-3d--tank-solo-leveling-stl-ready-for-3d-printing",
