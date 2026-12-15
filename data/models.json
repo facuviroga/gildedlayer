@@ -1,13 +1,25 @@
 {
-  "generated_at": "2026-12-13T21:38:23.051Z",
-  "new_count": 0,
-  "count": 2560,
+  "generated_at": "2026-12-15T01:45:18.323Z",
+  "new_count": 5,
+  "count": 2565,
   "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
     "[Tanuki Figures] missing #app[data-page] (Gumroad page shape changed?)"
   ],
   "models": [
+    {
+      "id": "zenith-collectibles--wallace-and-gromit-3d-print",
+      "slug": "wallace-and-gromit-3d-print",
+      "title": "WALLACE AND GROMIT 3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/8v42xtcwdlhmadvegt3paod553uv",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/ipveny",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-15T01:45:18.323Z"
+    },
     {
       "id": "zenith-collectibles--doctor-doom-3d-print",
       "slug": "doctor-doom-3d-print",
@@ -19025,6 +19037,21 @@
       "first_seen": "2026-10-25T11:30:48.128Z"
     },
     {
+      "id": "b3dserk--b3dserk-november-term-2026-aquaman-sculpture-ready-for-printing",
+      "slug": "b3dserk-november-term-2026-aquaman-sculpture-ready-for-printing",
+      "title": "B3DSERK November Term 2026 Aquaman Sculpture ready for printing",
+      "creator": "B3DSerk",
+      "image": "https://public-files.gumroad.com/1h9fxohqv3t1xdgp9t027galcxng",
+      "source_url": "https://b3dserk.gumroad.com/l/AquamanS20261",
+      "description": "",
+      "tags": [
+        "dc",
+        "sculptures"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-15T01:45:18.323Z"
+    },
+    {
       "id": "b3dserk--b3dserk-november-term-2026-tin-tin-and-milou-diorama-ready-for-printing",
       "slug": "b3dserk-november-term-2026-tin-tin-and-milou-diorama-ready-for-printing",
       "title": "B3DSERK November Term 2026 Tin Tin and Milou Diorama ready for printing",
@@ -19039,6 +19066,36 @@
       "first_seen": "2026-11-30T19:14:57.961Z"
     },
     {
+      "id": "b3dserk--b3dserk-november-term-2026-armored-batman-sculpture-ready-for-printing",
+      "slug": "b3dserk-november-term-2026-armored-batman-sculpture-ready-for-printing",
+      "title": "B3DSERK November Term 2026 Armored Batman Sculpture ready for printing",
+      "creator": "B3DSerk",
+      "image": "https://public-files.gumroad.com/q09vo3kdn2xlp3qp4rztmkitkdnw",
+      "source_url": "https://b3dserk.gumroad.com/l/ArmoredBatmanS",
+      "description": "",
+      "tags": [
+        "dc",
+        "sculptures"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-15T01:45:18.323Z"
+    },
+    {
+      "id": "b3dserk--b3dserk-november-term-2026-aquaman-portrait-bust-ready-for-printing",
+      "slug": "b3dserk-november-term-2026-aquaman-portrait-bust-ready-for-printing",
+      "title": "B3DSERK November Term 2026 Aquaman Portrait Bust ready for printing",
+      "creator": "B3DSerk",
+      "image": "https://public-files.gumroad.com/5wjrxmywlywg4heuvxjdjq02thkc",
+      "source_url": "https://b3dserk.gumroad.com/l/AquamanPB20261",
+      "description": "",
+      "tags": [
+        "dc",
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-15T01:45:18.323Z"
+    },
+    {
       "id": "b3dserk--b3dserk-november-term-2026-tin-tin-portrait-bust-ready-for-printing",
       "slug": "b3dserk-november-term-2026-tin-tin-portrait-bust-ready-for-printing",
       "title": "B3DSERK November Term 2026 Tin Tin Portrait Bust ready for printing",
@@ -19051,6 +19108,21 @@
       ],
       "featured": false,
       "first_seen": "2026-12-05T15:38:35.161Z"
+    },
+    {
+      "id": "b3dserk--b3dserk-november-term-2026-armored-batman-portrait-bust-ready-for-printing",
+      "slug": "b3dserk-november-term-2026-armored-batman-portrait-bust-ready-for-printing",
+      "title": "B3DSERK November Term 2026 Armored Batman Portrait Bust ready for printing",
+      "creator": "B3DSerk",
+      "image": "https://public-files.gumroad.com/iz9gk5jz0bvmx9s9zd474d89veem",
+      "source_url": "https://b3dserk.gumroad.com/l/ArmoredB",
+      "description": "",
+      "tags": [
+        "dc",
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-15T01:45:18.323Z"
     },
     {
       "id": "b3dserk--b3dserk-november-term-2026-milou-portrait-bust-ready-for-printing",
