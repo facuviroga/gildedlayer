@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T01:45:18.323Z",
-  "new_count": 5,
-  "count": 2565,
+  "generated_at": "2026-12-16T02:20:13.106Z",
+  "new_count": 6,
+  "count": 2571,
   "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -19225,6 +19225,93 @@
       ],
       "featured": false,
       "first_seen": "2026-12-04T14:52:06.263Z"
+    },
+    {
+      "id": "kaidan-3d--santa-chopper-one-piece-stl-ready-for-3d-printing",
+      "slug": "santa-chopper-one-piece-stl-ready-for-3d-printing",
+      "title": "Santa Chopper ONE PIECE - STL Ready for 3D Printing",
+      "creator": "Kaidan 3D",
+      "image": "https://public-files.gumroad.com/k9e9fait0r3jikvk1dft8avwhh8b",
+      "source_url": "https://kaidan3d.gumroad.com/l/yhsbtm",
+      "description": "",
+      "tags": [
+        "anime",
+        "one-piece"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-16T02:20:13.106Z"
+    },
+    {
+      "id": "kaidan-3d--funny-valentine-jojo-s-bizarre-adventure-stl-ready-for-3d-printing",
+      "slug": "funny-valentine-jojo-s-bizarre-adventure-stl-ready-for-3d-printing",
+      "title": "Funny Valentine JOJO'S BIZARRE ADVENTURE - STL Ready for 3D Printing",
+      "creator": "Kaidan 3D",
+      "image": "https://public-files.gumroad.com/kft9qnsa5xdyya8w6ztsx47id8wy",
+      "source_url": "https://kaidan3d.gumroad.com/l/qftxnk",
+      "description": "",
+      "tags": [
+        "anime",
+        "jojo"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-16T02:20:13.106Z"
+    },
+    {
+      "id": "kaidan-3d--rudeus-greyrat-mushoku-tensei-stl-ready-for-3d-printing",
+      "slug": "rudeus-greyrat-mushoku-tensei-stl-ready-for-3d-printing",
+      "title": "Rudeus Greyrat MUSHOKU TENSEI - STL Ready for 3D Printing",
+      "creator": "Kaidan 3D",
+      "image": "https://public-files.gumroad.com/14jl137molb79oo27jsfyye7euz9",
+      "source_url": "https://kaidan3d.gumroad.com/l/brpjl",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-16T02:20:13.106Z"
+    },
+    {
+      "id": "kaidan-3d--adult-toph-avatar-the-last-airbendender-stl-ready-for-3d-printing",
+      "slug": "adult-toph-avatar-the-last-airbendender-stl-ready-for-3d-printing",
+      "title": "Adult Toph AVATAR: THE LAST AIRBENDENDER - STL Ready for 3D Printing",
+      "creator": "Kaidan 3D",
+      "image": "https://public-files.gumroad.com/xj67csy5qx006pbutxbp11z2x1z5",
+      "source_url": "https://kaidan3d.gumroad.com/l/vllzuj",
+      "description": "",
+      "tags": [
+        "avatar-last-airbender"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-16T02:20:13.106Z"
+    },
+    {
+      "id": "kaidan-3d--jinx-x-ekko-league-of-legends-stl-ready-for-3d-printing",
+      "slug": "jinx-x-ekko-league-of-legends-stl-ready-for-3d-printing",
+      "title": "Jinx x Ekko LEAGUE OF LEGENDS  - STL Ready for 3D Printing",
+      "creator": "Kaidan 3D",
+      "image": "https://public-files.gumroad.com/nd7kfkg0a9w6cq36dz5redd4oiiu",
+      "source_url": "https://kaidan3d.gumroad.com/l/faqqhy",
+      "description": "",
+      "tags": [
+        "videogames",
+        "league-of-legends"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-16T02:20:13.106Z"
+    },
+    {
+      "id": "kaidan-3d--sylvanas-windrunner-warcraft-stl-ready-for-3d-printing",
+      "slug": "sylvanas-windrunner-warcraft-stl-ready-for-3d-printing",
+      "title": "Sylvanas Windrunner WARCRAFT - STL Ready for 3D Printing",
+      "creator": "Kaidan 3D",
+      "image": "https://public-files.gumroad.com/ccyrsuas316kfswd2zs2j09kog6p",
+      "source_url": "https://kaidan3d.gumroad.com/l/xuuywh",
+      "description": "",
+      "tags": [
+        "warcraft",
+        "world-of-warcraft",
+        "videogames"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-16T02:20:13.106Z"
     },
     {
       "id": "kaidan-3d--urahara-kisuke-bankai-bleach-stl-ready-for-3d-printing",
