@@ -1,13 +1,28 @@
 {
-  "generated_at": "2026-12-21T15:24:07.649Z",
-  "new_count": 0,
-  "count": 2571,
+  "generated_at": "2026-12-22T14:01:46.308Z",
+  "new_count": 1,
+  "count": 2572,
   "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
     "[Tanuki Figures] missing #app[data-page] (Gumroad page shape changed?)"
   ],
   "models": [
+    {
+      "id": "zenith-collectibles--aloy-3d-print",
+      "slug": "aloy-3d-print",
+      "title": "ALOY 3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/wx98szh69rmv8mq2q7hmn93s7tpb",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/nlfefl",
+      "description": "",
+      "tags": [
+        "horizon-zero-dawn",
+        "videogames"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-22T14:01:46.308Z"
+    },
     {
       "id": "zenith-collectibles--wallace-and-gromit-3d-print",
       "slug": "wallace-and-gromit-3d-print",
