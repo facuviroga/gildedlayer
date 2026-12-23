@@ -1,13 +1,41 @@
 {
-  "generated_at": "2026-12-22T14:01:46.308Z",
-  "new_count": 1,
-  "count": 2572,
+  "generated_at": "2026-12-23T13:50:06.642Z",
+  "new_count": 2,
+  "count": 2574,
   "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
     "[Tanuki Figures] missing #app[data-page] (Gumroad page shape changed?)"
   ],
   "models": [
+    {
+      "id": "zenith-collectibles--santa-jack-skellington-3d-print",
+      "slug": "santa-jack-skellington-3d-print",
+      "title": "SANTA JACK SKELLINGTON 3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/u7f0yuffkmhkm9g8a55ax6l36so9",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/zadhmk",
+      "description": "",
+      "tags": [
+        "movies"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-23T13:50:06.642Z"
+    },
+    {
+      "id": "zenith-collectibles--jack-skellington-3d-print",
+      "slug": "jack-skellington-3d-print",
+      "title": "JACK SKELLINGTON 3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/ce26i66qdhfazf3heiobvws02wqo",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/vccyri",
+      "description": "",
+      "tags": [
+        "movies"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-23T13:50:06.642Z"
+    },
     {
       "id": "zenith-collectibles--aloy-3d-print",
       "slug": "aloy-3d-print",
