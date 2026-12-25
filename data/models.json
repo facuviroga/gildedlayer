@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T13:54:20.744Z",
-  "new_count": 0,
-  "count": 2574,
+  "generated_at": "2026-12-25T13:48:17.136Z",
+  "new_count": 5,
+  "count": 2579,
   "excluded_count": 42,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -15800,6 +15800,82 @@
       ],
       "featured": false,
       "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "3d-wicked--wicked-november-2026-term-colossus-mcu-sculpture-tested-and-ready-for-3d-printin",
+      "slug": "wicked-november-2026-term-colossus-mcu-sculpture-tested-and-ready-for-3d-printin",
+      "title": "Wicked November 2026 Term Colossus MCU Sculpture: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/1zg8cu2y1sitrfffgo8j5o845uv5",
+      "source_url": "https://3dwicked.gumroad.com/l/rbfmtm",
+      "description": "",
+      "tags": [
+        "marvel",
+        "x-men",
+        "sculptures"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-25T13:48:17.136Z"
+    },
+    {
+      "id": "3d-wicked--wicked-november-2026-santa-sculpture-tested-and-ready-for-3d-printing",
+      "slug": "wicked-november-2026-santa-sculpture-tested-and-ready-for-3d-printing",
+      "title": "Wicked November 2026 Santa Sculpture: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/pldemtajyes5dwaw8ck73245vxwn",
+      "source_url": "https://3dwicked.gumroad.com/l/mrykef",
+      "description": "",
+      "tags": [
+        "sculptures"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-25T13:48:17.136Z"
+    },
+    {
+      "id": "3d-wicked--wicked-november-2026-hulk-sculpture-tested-and-ready-for-3d-printing",
+      "slug": "wicked-november-2026-hulk-sculpture-tested-and-ready-for-3d-printing",
+      "title": "Wicked November 2026 Hulk Sculpture: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/vs7v9782ivyrn1askbtf6b5c9o3x",
+      "source_url": "https://3dwicked.gumroad.com/l/xujzidg",
+      "description": "",
+      "tags": [
+        "marvel",
+        "avengers",
+        "sculptures"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-25T13:48:17.136Z"
+    },
+    {
+      "id": "3d-wicked--wicked-november-2026-hulk-bust-tested-and-ready-for-3d-printing",
+      "slug": "wicked-november-2026-hulk-bust-tested-and-ready-for-3d-printing",
+      "title": "Wicked November 2026 Hulk Bust: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/qbx0h6tovjhcm05m2eqfagonbml0",
+      "source_url": "https://3dwicked.gumroad.com/l/nhvkdj",
+      "description": "",
+      "tags": [
+        "marvel",
+        "avengers",
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-25T13:48:17.136Z"
+    },
+    {
+      "id": "3d-wicked--wicked-november-2026-santa-bust-tested-and-ready-for-3d-printing",
+      "slug": "wicked-november-2026-santa-bust-tested-and-ready-for-3d-printing",
+      "title": "Wicked November 2026 Santa Bust: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/ewix0nw5buv7vfaqu3exk9tfzw09",
+      "source_url": "https://3dwicked.gumroad.com/l/vpvnbg",
+      "description": "",
+      "tags": [
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-25T13:48:17.136Z"
     },
     {
       "id": "rechtag-studio--batman-who-laughs",
