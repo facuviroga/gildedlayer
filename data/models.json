@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T13:04:26.357Z",
+  "generated_at": "2026-12-27T13:18:26.330Z",
   "new_count": 0,
   "count": 2579,
-  "excluded_count": 42,
+  "excluded_count": 43,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
     "[Tanuki Figures] missing #app[data-page] (Gumroad page shape changed?)"
