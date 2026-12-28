@@ -1,13 +1,28 @@
 {
-  "generated_at": "2026-12-27T13:18:26.330Z",
-  "new_count": 0,
-  "count": 2579,
+  "generated_at": "2026-12-28T16:40:52.737Z",
+  "new_count": 2,
+  "count": 2581,
   "excluded_count": 43,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
     "[Tanuki Figures] missing #app[data-page] (Gumroad page shape changed?)"
   ],
   "models": [
+    {
+      "id": "zenith-collectibles--gon-3d-print",
+      "slug": "gon-3d-print",
+      "title": "GON 3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/ki6eqybzvfbvxj53z8mjnsbw7hpq",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/rffsr",
+      "description": "",
+      "tags": [
+        "anime",
+        "hunter-x-hunter"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-28T16:40:52.737Z"
+    },
     {
       "id": "zenith-collectibles--santa-jack-skellington-3d-print",
       "slug": "santa-jack-skellington-3d-print",
@@ -464,6 +479,18 @@
       "first_seen": "2026-07-24T08:42:31.763Z"
     },
     {
+      "id": "zenith-collectibles--buzz-3d-print",
+      "slug": "buzz-3d-print",
+      "title": "BUZZ  3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/j6uqr8oeolvvd148lyjog964r80r",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/lrwtf",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-07-07T10:00:37.795Z"
+    },
+    {
       "id": "zenith-collectibles--dark-souls-3d-print",
       "slug": "dark-souls-3d-print",
       "title": "DARK SOULS 3D PRINT",
@@ -485,18 +512,6 @@
       "creator": "Zenith Collectibles",
       "image": "https://public-files.gumroad.com/2dvrj35h457goivaggktrxg7evdy",
       "source_url": "https://zenithcollectibles.gumroad.com/l/zuerke",
-      "description": "",
-      "tags": [],
-      "featured": false,
-      "first_seen": "2026-07-07T10:00:37.795Z"
-    },
-    {
-      "id": "zenith-collectibles--buzz-3d-print",
-      "slug": "buzz-3d-print",
-      "title": "BUZZ  3D PRINT",
-      "creator": "Zenith Collectibles",
-      "image": "https://public-files.gumroad.com/j6uqr8oeolvvd148lyjog964r80r",
-      "source_url": "https://zenithcollectibles.gumroad.com/l/lrwtf",
       "description": "",
       "tags": [],
       "featured": false,
@@ -15816,6 +15831,22 @@
       ],
       "featured": false,
       "first_seen": "2026-12-25T13:48:17.136Z"
+    },
+    {
+      "id": "3d-wicked--wicked-november-2026-term-colossus-mcu-bust-tested-and-ready-for-3d-printing",
+      "slug": "wicked-november-2026-term-colossus-mcu-bust-tested-and-ready-for-3d-printing",
+      "title": "Wicked November 2026 Term Colossus MCU Bust: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/sfju2c3omvmco05erjgiz4jldfdh",
+      "source_url": "https://3dwicked.gumroad.com/l/cwjfmb",
+      "description": "",
+      "tags": [
+        "marvel",
+        "x-men",
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-28T16:40:52.737Z"
     },
     {
       "id": "3d-wicked--wicked-november-2026-santa-sculpture-tested-and-ready-for-3d-printing",
