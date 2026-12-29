@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T16:40:52.737Z",
-  "new_count": 2,
-  "count": 2581,
+  "generated_at": "2026-12-29T15:01:15.354Z",
+  "new_count": 1,
+  "count": 2582,
   "excluded_count": 43,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -15847,6 +15847,22 @@
       ],
       "featured": false,
       "first_seen": "2026-12-28T16:40:52.737Z"
+    },
+    {
+      "id": "3d-wicked--wicked-november-2026-term-hulk-vs-santa-diorama-tested-and-ready-for-3d-printing",
+      "slug": "wicked-november-2026-term-hulk-vs-santa-diorama-tested-and-ready-for-3d-printing",
+      "title": "Wicked November 2026 Term Hulk VS Santa Diorama: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/smzl0cgqb0ip8ltgxtpe0zts2x7h",
+      "source_url": "https://3dwicked.gumroad.com/l/fircfe",
+      "description": "",
+      "tags": [
+        "marvel",
+        "avengers",
+        "dioramas"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-29T15:01:15.354Z"
     },
     {
       "id": "3d-wicked--wicked-november-2026-santa-sculpture-tested-and-ready-for-3d-printing",
