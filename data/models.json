@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T15:01:15.354Z",
+  "generated_at": "2026-12-30T14:20:28.328Z",
   "new_count": 1,
-  "count": 2582,
+  "count": 2583,
   "excluded_count": 43,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -23452,6 +23452,18 @@
       ],
       "featured": false,
       "first_seen": "2020-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "vs3d--november-2026-and-back",
+      "slug": "november-2026-and-back",
+      "title": "November 2026 and back ",
+      "creator": "VS3D",
+      "image": "https://public-files.gumroad.com/q6u9whgm8abxjgnxujp02yigkh1h",
+      "source_url": "https://vs3d.gumroad.com/l/gsabsm",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-30T14:20:28.328Z"
     },
     {
       "id": "vs3d--mikey-90-s-toon-tmnt",
