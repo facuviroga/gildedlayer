@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T14:20:28.328Z",
-  "new_count": 1,
-  "count": 2583,
+  "generated_at": "2026-12-31T14:32:59.167Z",
+  "new_count": 14,
+  "count": 2597,
   "excluded_count": 43,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -23454,6 +23454,59 @@
       "first_seen": "2020-01-01T00:00:00.000Z"
     },
     {
+      "id": "vs3d--night-king-and-undead-viserion-diorama",
+      "slug": "night-king-and-undead-viserion-diorama",
+      "title": "Night King and Undead Viserion Diorama",
+      "creator": "VS3D",
+      "image": "https://public-files.gumroad.com/u5o0quhmjfck3aon2wqlvl7bft47",
+      "source_url": "https://vs3d.gumroad.com/l/dsankd",
+      "description": "",
+      "tags": [
+        "dioramas"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "vs3d--joe-dirt",
+      "slug": "joe-dirt",
+      "title": "Joe Dirt",
+      "creator": "VS3D",
+      "image": "https://public-files.gumroad.com/2t98d6z2bawqfatewgh3euuew86m",
+      "source_url": "https://vs3d.gumroad.com/l/tuczyf",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "vs3d--david-lost-boys",
+      "slug": "david-lost-boys",
+      "title": "David-Lost Boys",
+      "creator": "VS3D",
+      "image": "https://public-files.gumroad.com/67kyjepk4frsq7gsxaacvyz210wr",
+      "source_url": "https://vs3d.gumroad.com/l/jsfloc",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "vs3d--donatello-90s-toon-tmnt",
+      "slug": "donatello-90s-toon-tmnt",
+      "title": "Donatello 90s Toon TMNT",
+      "creator": "VS3D",
+      "image": "https://public-files.gumroad.com/cc2fhqy2za0jr18mvft9g4rbjhzu",
+      "source_url": "https://vs3d.gumroad.com/l/hrkdby",
+      "description": "",
+      "tags": [
+        "cartoons",
+        "tmnt"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
       "id": "vs3d--november-2026-and-back",
       "slug": "november-2026-and-back",
       "title": "November 2026 and back ",
@@ -38322,6 +38375,131 @@
       ],
       "featured": false,
       "first_seen": "2026-12-07T19:35:57.513Z"
+    },
+    {
+      "id": "carlos-edu--carmila-3d-print",
+      "slug": "carmila-3d-print",
+      "title": "Carmila 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/orc3ukawt29eaart0g734l7f04xh",
+      "source_url": "https://carlosedu.gumroad.com/l/fgdzvc",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "carlos-edu--cloud-3d-print",
+      "slug": "cloud-3d-print",
+      "title": "Cloud 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/1sgqy123hkwjz5iqgwfm83qf9ozs",
+      "source_url": "https://carlosedu.gumroad.com/l/nhmmb",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "carlos-edu--dio-diego-brando-3d-print",
+      "slug": "dio-diego-brando-3d-print",
+      "title": "Dio - Diego Brando 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/asdyplklnmwcikaaffrcv2a69njq",
+      "source_url": "https://carlosedu.gumroad.com/l/wihds",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "carlos-edu--general-greivous-3d-print",
+      "slug": "general-greivous-3d-print",
+      "title": "General Greivous 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/7tweijh7clynmhgnatnk7qv21ndy",
+      "source_url": "https://carlosedu.gumroad.com/l/isdcaz",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "carlos-edu--knight-cat-3d-print",
+      "slug": "knight-cat-3d-print",
+      "title": "Knight Cat 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/797jn8oilvw2whlgjo303xhqmyr4",
+      "source_url": "https://carlosedu.gumroad.com/l/ignpkg",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "carlos-edu--usagi-tsukino-3d-print",
+      "slug": "usagi-tsukino-3d-print",
+      "title": "Usagi Tsukino 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/0y8c4i6qaq4fcbi6uvzpsgjp4dni",
+      "source_url": "https://carlosedu.gumroad.com/l/wsyclz",
+      "description": "",
+      "tags": [
+        "sailor-moon",
+        "anime"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "carlos-edu--queen-marika-3d-print",
+      "slug": "queen-marika-3d-print",
+      "title": "Queen Marika 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/hirdu3qbq6ez7ej7ghjhdcetvs0x",
+      "source_url": "https://carlosedu.gumroad.com/l/hvqdd",
+      "description": "",
+      "tags": [
+        "elden-ring"
+      ],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "carlos-edu--riju-3d-print",
+      "slug": "riju-3d-print",
+      "title": "Riju 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/52ftc4aewl8l81uvfdjnl8mc36xj",
+      "source_url": "https://carlosedu.gumroad.com/l/iggrfp",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "carlos-edu--sheik-3d-print",
+      "slug": "sheik-3d-print",
+      "title": "Sheik 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/f9hm7hravn34cglq43vxlh746o8d",
+      "source_url": "https://carlosedu.gumroad.com/l/qsbzdt",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
+    },
+    {
+      "id": "carlos-edu--vampire-hunter-3d-print",
+      "slug": "vampire-hunter-3d-print",
+      "title": "Vampire Hunter 3D Print",
+      "creator": "Carlos Edu",
+      "image": "https://public-files.gumroad.com/ch4v4g2eo493pollqtq6m2vneqzs",
+      "source_url": "https://carlosedu.gumroad.com/l/hyvqyh",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-12-31T14:32:59.167Z"
     }
   ]
 }
