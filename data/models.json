@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T14:32:59.167Z",
-  "new_count": 14,
-  "count": 2597,
+  "generated_at": "2027-01-01T14:58:05.374Z",
+  "new_count": 8,
+  "count": 2605,
   "excluded_count": 43,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
@@ -15817,6 +15817,54 @@
       "first_seen": "2026-11-30T19:14:57.961Z"
     },
     {
+      "id": "3d-wicked--wicked-november-2026-term-wolverine-vs-beast-diorama-tested-and-ready-for-3d-pri",
+      "slug": "wicked-november-2026-term-wolverine-vs-beast-diorama-tested-and-ready-for-3d-pri",
+      "title": "Wicked November 2026 Term Wolverine vs Beast Diorama: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/2hukfpk6ct9wowtoos47jf7rcy5d",
+      "source_url": "https://3dwicked.gumroad.com/l/hdfitl",
+      "description": "",
+      "tags": [
+        "marvel",
+        "x-men",
+        "dioramas"
+      ],
+      "featured": false,
+      "first_seen": "2027-01-01T14:58:05.374Z"
+    },
+    {
+      "id": "3d-wicked--wicked-november-2026-term-wolverine-sculpture-tested-and-ready-for-3d-printing",
+      "slug": "wicked-november-2026-term-wolverine-sculpture-tested-and-ready-for-3d-printing",
+      "title": "Wicked November 2026 Term Wolverine Sculpture: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/81io42teugomabam155u4asnyktf",
+      "source_url": "https://3dwicked.gumroad.com/l/ttizim",
+      "description": "",
+      "tags": [
+        "marvel",
+        "x-men",
+        "sculptures"
+      ],
+      "featured": false,
+      "first_seen": "2027-01-01T14:58:05.374Z"
+    },
+    {
+      "id": "3d-wicked--wicked-november-2026-term-beast-sculpture-tested-and-ready-for-3d-printing",
+      "slug": "wicked-november-2026-term-beast-sculpture-tested-and-ready-for-3d-printing",
+      "title": "Wicked November 2026 Term Beast Sculpture: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/td1ea78l58fr2kqfdoa4gebofa8z",
+      "source_url": "https://3dwicked.gumroad.com/l/fmirfw",
+      "description": "",
+      "tags": [
+        "marvel",
+        "x-men",
+        "sculptures"
+      ],
+      "featured": false,
+      "first_seen": "2027-01-01T14:58:05.374Z"
+    },
+    {
       "id": "3d-wicked--wicked-november-2026-term-colossus-mcu-sculpture-tested-and-ready-for-3d-printin",
       "slug": "wicked-november-2026-term-colossus-mcu-sculpture-tested-and-ready-for-3d-printin",
       "title": "Wicked November 2026 Term Colossus MCU Sculpture: Tested and ready for 3D printing",
@@ -15831,6 +15879,38 @@
       ],
       "featured": false,
       "first_seen": "2026-12-25T13:48:17.136Z"
+    },
+    {
+      "id": "3d-wicked--wicked-november-2026-term-wolverine-bust-tested-and-ready-for-3d-printing",
+      "slug": "wicked-november-2026-term-wolverine-bust-tested-and-ready-for-3d-printing",
+      "title": "Wicked November 2026 Term Wolverine Bust: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/wv50peh9ir4ttrwpeyxsnwnlyadz",
+      "source_url": "https://3dwicked.gumroad.com/l/gtnthlq",
+      "description": "",
+      "tags": [
+        "marvel",
+        "x-men",
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2027-01-01T14:58:05.374Z"
+    },
+    {
+      "id": "3d-wicked--wicked-november-2026-term-beast-bust-tested-and-ready-for-3d-printing",
+      "slug": "wicked-november-2026-term-beast-bust-tested-and-ready-for-3d-printing",
+      "title": "Wicked November 2026 Term Beast Bust: Tested and ready for 3D printing",
+      "creator": "3D Wicked",
+      "image": "https://public-files.gumroad.com/6qbj8fm4jycftje3dngpl276vgse",
+      "source_url": "https://3dwicked.gumroad.com/l/wgfim",
+      "description": "",
+      "tags": [
+        "marvel",
+        "x-men",
+        "busts"
+      ],
+      "featured": false,
+      "first_seen": "2027-01-01T14:58:05.374Z"
     },
     {
       "id": "3d-wicked--wicked-november-2026-term-colossus-mcu-bust-tested-and-ready-for-3d-printing",
@@ -17962,6 +18042,49 @@
       ],
       "featured": false,
       "first_seen": "2026-11-30T19:14:57.961Z"
+    },
+    {
+      "id": "tooniverse83--captain-hook-stl",
+      "slug": "captain-hook-stl",
+      "title": "CAPTAIN HOOK STL",
+      "creator": "Tooniverse83",
+      "image": "https://public-files.gumroad.com/agkewswijjje4lsmn9c2ia17n0jm",
+      "source_url": "https://tooniverse83.gumroad.com/l/CAPTAINHOOK",
+      "description": "",
+      "tags": [
+        "cartoons"
+      ],
+      "featured": false,
+      "first_seen": "2027-01-01T14:58:05.374Z"
+    },
+    {
+      "id": "tooniverse83--king-arthur-stl",
+      "slug": "king-arthur-stl",
+      "title": "KING ARTHUR STL",
+      "creator": "Tooniverse83",
+      "image": "https://public-files.gumroad.com/h8s7afu2n3umeox55gand3cedacu",
+      "source_url": "https://tooniverse83.gumroad.com/l/KINGARTHUR",
+      "description": "",
+      "tags": [
+        "cartoons",
+        "arthurian"
+      ],
+      "featured": false,
+      "first_seen": "2027-01-01T14:58:05.374Z"
+    },
+    {
+      "id": "tooniverse83--sylvester-and-tweety-bird-stl",
+      "slug": "sylvester-and-tweety-bird-stl",
+      "title": "SYLVESTER AND TWEETY BIRD STL",
+      "creator": "Tooniverse83",
+      "image": "https://public-files.gumroad.com/c8dx00oy8m4gi5esrzo5hsqzlq0g",
+      "source_url": "https://tooniverse83.gumroad.com/l/SYLVESTERTWEETY",
+      "description": "",
+      "tags": [
+        "cartoons"
+      ],
+      "featured": false,
+      "first_seen": "2027-01-01T14:58:05.374Z"
     },
     {
       "id": "b3dserk--b3dserk-june-term-2024-violator-sculpture-ready-for-printing",
