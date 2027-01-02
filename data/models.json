@@ -1,13 +1,25 @@
 {
-  "generated_at": "2027-01-01T14:58:05.374Z",
-  "new_count": 8,
-  "count": 2605,
+  "generated_at": "2027-01-02T13:45:06.731Z",
+  "new_count": 7,
+  "count": 2612,
   "excluded_count": 43,
   "errors": [
     "[Zez Collectibles] missing #app[data-page] (Gumroad page shape changed?)",
     "[Tanuki Figures] missing #app[data-page] (Gumroad page shape changed?)"
   ],
   "models": [
+    {
+      "id": "zenith-collectibles--buzz-3d-print",
+      "slug": "buzz-3d-print",
+      "title": "BUZZ  3D PRINT",
+      "creator": "Zenith Collectibles",
+      "image": "https://public-files.gumroad.com/j6uqr8oeolvvd148lyjog964r80r",
+      "source_url": "https://zenithcollectibles.gumroad.com/l/lrwtf",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2026-07-07T10:00:37.795Z"
+    },
     {
       "id": "zenith-collectibles--gon-3d-print",
       "slug": "gon-3d-print",
@@ -477,18 +489,6 @@
       ],
       "featured": false,
       "first_seen": "2026-07-24T08:42:31.763Z"
-    },
-    {
-      "id": "zenith-collectibles--buzz-3d-print",
-      "slug": "buzz-3d-print",
-      "title": "BUZZ  3D PRINT",
-      "creator": "Zenith Collectibles",
-      "image": "https://public-files.gumroad.com/j6uqr8oeolvvd148lyjog964r80r",
-      "source_url": "https://zenithcollectibles.gumroad.com/l/lrwtf",
-      "description": "",
-      "tags": [],
-      "featured": false,
-      "first_seen": "2026-07-07T10:00:37.795Z"
     },
     {
       "id": "zenith-collectibles--dark-souls-3d-print",
@@ -16932,6 +16932,96 @@
       ],
       "featured": false,
       "first_seen": "2026-12-03T07:22:15.172Z"
+    },
+    {
+      "id": "rechtag-studio--jason-december-2026",
+      "slug": "jason-december-2026",
+      "title": "Jason - December 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/3g09uuztp4gjbvzoiudv6mfuvh71",
+      "source_url": "https://rechtagstudio.gumroad.com/l/jason",
+      "description": "",
+      "tags": [
+        "horror"
+      ],
+      "featured": false,
+      "first_seen": "2027-01-02T13:45:06.731Z"
+    },
+    {
+      "id": "rechtag-studio--steve-rogers-december-2026",
+      "slug": "steve-rogers-december-2026",
+      "title": "Steve Rogers - December 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/77plowms3580tjw1d3pyi475nw8u",
+      "source_url": "https://rechtagstudio.gumroad.com/l/steverogers",
+      "description": "",
+      "tags": [
+        "marvel"
+      ],
+      "featured": false,
+      "first_seen": "2027-01-02T13:45:06.731Z"
+    },
+    {
+      "id": "rechtag-studio--pickle-rick-december-2026",
+      "slug": "pickle-rick-december-2026",
+      "title": "Pickle Rick - December 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/2d1pgmvjliflpuc3u3tv7mvn3a79",
+      "source_url": "https://rechtagstudio.gumroad.com/l/picklerick",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2027-01-02T13:45:06.731Z"
+    },
+    {
+      "id": "rechtag-studio--obito-december-2026",
+      "slug": "obito-december-2026",
+      "title": "Obito - December 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/wuicv5ox1ry4wo8vnd9g4x38wwrf",
+      "source_url": "https://rechtagstudio.gumroad.com/l/obito",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2027-01-02T13:45:06.731Z"
+    },
+    {
+      "id": "rechtag-studio--grace-december-2026",
+      "slug": "grace-december-2026",
+      "title": "Grace - December 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/1gw1geaty6x04gktpoczcwori5yw",
+      "source_url": "https://rechtagstudio.gumroad.com/l/grace",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2027-01-02T13:45:06.731Z"
+    },
+    {
+      "id": "rechtag-studio--lifeguard-dog-december-2026",
+      "slug": "lifeguard-dog-december-2026",
+      "title": "Lifeguard Dog - December 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/8dl736f9l55aeuafdff5wa0bx52n",
+      "source_url": "https://rechtagstudio.gumroad.com/l/lifeguarddog",
+      "description": "",
+      "tags": [],
+      "featured": false,
+      "first_seen": "2027-01-02T13:45:06.731Z"
+    },
+    {
+      "id": "rechtag-studio--chibi-doctor-doom-december-2026",
+      "slug": "chibi-doctor-doom-december-2026",
+      "title": "Chibi Doctor Doom - December 2026",
+      "creator": "Rechtag Studio",
+      "image": "https://public-files.gumroad.com/84hk0n17rv23qkcimyudz9ypccra",
+      "source_url": "https://rechtagstudio.gumroad.com/l/chibidoom",
+      "description": "",
+      "tags": [
+        "chibi"
+      ],
+      "featured": false,
+      "first_seen": "2027-01-02T13:45:06.731Z"
     },
     {
       "id": "tooniverse83--hank-stl",
